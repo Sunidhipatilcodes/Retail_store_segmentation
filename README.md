@@ -2,7 +2,7 @@
 
 Group the stores of a retail chain by **sales, footfall, basket size and location type**, so the business can plan **stock and promotions** for each group.
 
-**Live app:** _paste your Streamlit link here_
+**Live app:**[ _paste your Streamlit link here_](https://themachinelearning-retail-store-segmentation.streamlit.app/)
 
 ## Method
 1. **Data:** 200 synthetic stores of a fictional Indian retail chain (`generate_data.py`). Public data rarely has footfall and basket size together, so the data is simulated with realistic ranges.
