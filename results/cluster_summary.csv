@@ -1,0 +1,5 @@
+cluster,stores,avg_sales,avg_footfall,avg_basket,main_location,name,sales,footfall,basket,stock_plan,promotion_plan
+0,49,11987584.0,45228.0,461.0,Urban,Quick-trip stores (Urban),Low,High,Low,"Fast-moving essentials, snacks and grab-and-go items; small pack sizes.",Combo deals and 'add one more' offers at billing to raise basket size.
+1,51,4263525.0,11637.0,651.0,Rural,Small local stores (Rural),Low,Low,Low,"Lean, essentials-focused stock to avoid wastage; local preferences.","Low-cost local promotions, festival offers and value packs."
+2,62,26118255.0,27814.0,1621.0,Suburban,Big-basket family stores (Suburban),High,Low,High,"Bulk packs, household and family-size products; wide variety.","Weekend family offers, bulk discounts and referral schemes to raise footfall."
+3,38,35277773.0,54706.0,1130.0,Mall,Flagship stores (Mall),High,High,Medium,Deep stock of best-sellers and premium ranges; replenish frequently.,Launch new products here; brand events and premium loyalty perks.
